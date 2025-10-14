@@ -1,30 +1,13 @@
-# Voice Without Borders Dashboards
+## Voice Without Borders: Impact Dashboard 🚀
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+### About This Project 🎉
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/kharoldmiguel-gmailcoms-projects/v0-voice-without-borders-dashboards)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/projects/WFd7S694F84)
+I'm thrilled to share that I won a [Carleton Blueprint](https://www.linkedin.com/company/cublueprint/) Challenge hosted by [Justin Zhang](https://www.linkedin.com/in/justinzhang17/)! During this event, I created a data pipeline and dashboard for a non-profit organization to measure the impact of their app—all within just one hour. ⏱️
 
-## Overview
+Instead of a micro challenge, I took on a macro challenge: rapidly building a system to measure real impact by defining Key Performance Indicators (KPIs) 📊, designing a simple data flow diagram 🗂️, and prototyping a dashboard using [v0 by Vercel](https://www.linkedin.com/company/v0dev/) ⚡.
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+All the analytics and trends are visualized in a clean, modern dashboard for easy reporting and review. See screenshots below for example views of real-time impact. 🖼️
 
-## Deployment
+---
 
-Your project is live at:
-
-**[https://vercel.com/kharoldmiguel-gmailcoms-projects/v0-voice-without-borders-dashboards](https://vercel.com/kharoldmiguel-gmailcoms-projects/v0-voice-without-borders-dashboards)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/projects/WFd7S694F84](https://v0.app/chat/projects/WFd7S694F84)**
-
-## How It Works
-
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+Ready to add this to your repo!
